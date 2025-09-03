@@ -1,0 +1,5 @@
+device: /dev/ttyUSB0
+frame_id: gps
+rate: 4
+baudrate: 115200
+
